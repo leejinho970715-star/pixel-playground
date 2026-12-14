@@ -10,7 +10,7 @@ a:focus-visible{outline:3px solid #f6ecff;outline-offset:5px}
 .top,.brand,footer{display:flex;align-items:center}
 .top{min-height:76px;justify-content:space-between;gap:12px}
 .brand{font:16px/.95 var(--pixel);text-decoration:none;gap:11px;letter-spacing:-.08em}
-.brand img{display:block;flex:none;object-fit:contain}
+.brand img{display:block;flex:none;object-fit:contain;image-rendering:pixelated}
 .key{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:44px;padding:6px 14px;background:linear-gradient(#f5e8ff,#c2aaff);border:1px solid #fff1ff;border-bottom:4px solid #8862c0;border-radius:5px;color:#281641;box-shadow:3px 4px #0b0920;text-decoration:none;font-weight:650;white-space:nowrap;transition:transform .13s,filter .13s,box-shadow .13s}
 .key:hover{filter:brightness(1.12);box-shadow:3px 4px #0b0920,0 0 18px #dbb8ff74}
 .key:active{transform:translate(2px,3px);box-shadow:1px 1px #0b0920}
@@ -19,11 +19,11 @@ a:focus-visible{outline:3px solid #f6ecff;outline-offset:5px}
 .window-dots{display:flex;gap:5px}
 .window-dots i{display:block;width:8px;height:8px;border:1px solid #775dbe;background:#ffe0fe}
 .window-dots i:nth-child(2){background:#c7f5ff}.window-dots i:nth-child(3){background:#faffb2}
-.hero-content{min-height:clamp(340px,44vw,468px);display:grid;align-content:center;justify-items:start;padding:clamp(24px,5.8vw,72px);background:linear-gradient(90deg,#110b29ef,#110b2994 44%,transparent 78%),#211741 url(./art/planet.jpg) center 53%/cover no-repeat}
+.hero-content{min-height:clamp(340px,44vw,468px);display:grid;align-content:center;justify-items:start;padding:clamp(24px,5.8vw,72px);background:linear-gradient(90deg,#110b29f2 0%,#110b29da 38%,#110b29a6 61%,#110b291c 83%,transparent),#211741 url(./art/arcade-hero.jpg) right center/cover no-repeat}
 h1,h2,h3{font-family:var(--pixel);font-weight:400;margin:0}
 h1{font-size:clamp(42px,9vw,110px);max-width:100%;line-height:.83;letter-spacing:-.115em;text-shadow:4px 5px #533484,7px 9px #0d0827}
 h1 em{display:block;color:#cfb7ff;font-style:normal}
-.hero-copy{max-inline-size:100%;font-size:clamp(16px,2vw,21px);line-height:1.6;color:#eee2ff;margin:25px 0 20px;word-break:keep-all;text-wrap:balance}
+.hero-copy{max-inline-size:100%;font-size:clamp(16px,2vw,21px);line-height:1.6;color:#eee2ff;margin:25px 0 20px;word-break:keep-all;text-wrap:balance;text-shadow:0 2px 6px #110b29}
 .hero-copy span{white-space:nowrap}
 .big{min-height:52px;padding-inline:20px}
 .library{padding:clamp(42px,7vw,76px) 0 36px;scroll-margin-top:12px}
@@ -38,15 +38,15 @@ h1 em{display:block;color:#cfb7ff;font-style:normal}
 .info .genre{color:var(--card);font-size:14px}
 .info h3{min-height:2.15em;font-size:clamp(16px,1.75vw,23px);line-height:1.02;letter-spacing:-.08em;color:#fff5ff}
 .branded-card .cover img{filter:contrast(1.12)}
-.branded-card .info h3{display:flex;align-items:center;gap:7px;max-width:100%}
-.branded-card .info h3 span{min-width:0;overflow-wrap:anywhere}
+.info h3:has(>.card-logo){display:flex;align-items:center;gap:7px;max-width:100%}
+.card-logo+span{min-width:0;overflow-wrap:anywhere}
 .card-logo{flex:none;width:24px;height:24px;object-fit:contain}
 .info p:not(.genre){margin-bottom:8px}
 .play{margin-top:auto;width:100%;justify-content:space-between;background:linear-gradient(#fff9ff,var(--card));border-bottom-color:color-mix(in srgb,var(--card),#272044 48%)}
 footer{justify-content:space-between;gap:10px;min-height:68px;border-top:1px solid #a184cc62;color:#c9b9ed;font-family:var(--pixel);font-size:15px}
 footer a{font:16px Galmuri,sans-serif;text-underline-offset:4px}
 @media(max-width:750px){.game-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.info h3{font-size:clamp(17px,3vw,26px)}}
-@media(max-width:530px){.shell{padding-inline:clamp(10px,3.4vw,14px)}.top{min-height:68px}.brand{font-size:14px}.brand img{width:38px;height:38px}.top .key{padding-inline:10px}.hero-content{min-height:340px;grid-template-columns:minmax(0,1fr);padding:28px clamp(12px,4vw,22px);background-position:57% center}h1{font-size:clamp(30px,10.3vw,53px)}.hero-copy{font-size:clamp(16px,4.3vw,19px);line-height:1.5;margin:clamp(16px,4.5vw,24px) 0 16px}.game-grid{gap:12px}.info{padding:9px}.info h3{font-size:clamp(13px,4.3vw,20px)}.info p:not(.genre){font-size:15px}}
+@media(max-width:530px){.shell{padding-inline:clamp(10px,3.4vw,14px)}.top{min-height:68px}.brand{font-size:14px}.brand img{width:38px;height:38px}.top .key{padding-inline:10px}.hero-content{min-height:340px;grid-template-columns:minmax(0,1fr);padding:28px clamp(12px,4vw,22px);background-image:linear-gradient(90deg,#110b29e8,#110b29ab 67%,#110b2955),url(./art/arcade-hero.jpg);background-position:right 18% center}h1{font-size:clamp(30px,10.3vw,53px)}.hero-copy{font-size:clamp(16px,4.3vw,19px);line-height:1.5;margin:clamp(16px,4.5vw,24px) 0 16px}.game-grid{gap:12px}.info{padding:9px}.info h3{font-size:clamp(13px,4.3vw,20px)}.info p:not(.genre){font-size:15px}}
 @media(max-width:330px){.game-grid{grid-template-columns:1fr}}
-@media(max-width:530px){.branded-card .info h3{gap:5px}.card-logo{width:20px;height:20px}}
+@media(max-width:530px){.info h3:has(>.card-logo){gap:5px}.card-logo{width:20px;height:20px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.key{transition:none}}
