@@ -10,7 +10,7 @@ a:focus-visible{outline:3px solid #f6ecff;outline-offset:5px}
 .top,.brand,footer{display:flex;align-items:center}
 .top{min-height:76px;justify-content:space-between;gap:12px}
 .brand{font:16px/.95 var(--pixel);text-decoration:none;gap:11px;letter-spacing:-.08em}
-.brand img{image-rendering:pixelated;object-fit:contain}
+.brand img{display:block;flex:none;object-fit:contain}
 .key{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:44px;padding:6px 14px;background:linear-gradient(#f5e8ff,#c2aaff);border:1px solid #fff1ff;border-bottom:4px solid #8862c0;border-radius:5px;color:#281641;box-shadow:3px 4px #0b0920;text-decoration:none;font-weight:650;white-space:nowrap;transition:transform .13s,filter .13s,box-shadow .13s}
 .key:hover{filter:brightness(1.12);box-shadow:3px 4px #0b0920,0 0 18px #dbb8ff74}
 .key:active{transform:translate(2px,3px);box-shadow:1px 1px #0b0920}
@@ -41,6 +41,6 @@ h1 em{display:block;color:#cfb7ff;font-style:normal}
 footer{justify-content:space-between;gap:10px;min-height:68px;border-top:1px solid #a184cc62;color:#c9b9ed;font-family:var(--pixel);font-size:15px}
 footer a{font:16px Galmuri,sans-serif;text-underline-offset:4px}
 @media(max-width:750px){.game-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.info h3{font-size:clamp(17px,3vw,26px)}}
-@media(max-width:530px){.shell{padding-inline:14px}.top{min-height:68px}.brand{font-size:14px}.brand img{width:33px;height:33px}.top .key{padding-inline:10px}.hero-content{min-height:340px;padding:20px;background-position:57% center}h1{font-size:clamp(35px,11vw,57px)}.game-grid{gap:12px}.info{padding:9px}.info h3{font-size:clamp(13px,4.3vw,20px)}.info p:not(.genre){font-size:15px}.desktop-break{display:none}}
+@media(max-width:530px){.shell{padding-inline:14px}.top{min-height:68px}.brand{font-size:14px}.brand img{width:38px;height:38px}.top .key{padding-inline:10px}.hero-content{min-height:340px;padding:20px;background-position:57% center}h1{font-size:clamp(35px,11vw,57px)}.game-grid{gap:12px}.info{padding:9px}.info h3{font-size:clamp(13px,4.3vw,20px)}.info p:not(.genre){font-size:15px}.desktop-break{display:none}}
 @media(max-width:330px){.game-grid{grid-template-columns:1fr}.hero-content{padding-inline:13px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.key{transition:none}}
