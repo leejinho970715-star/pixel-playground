@@ -7,6 +7,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://pixel-playground-mu.vercel.app/en/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://pixel-playground-mu.vercel.app/ja/" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pixel-playground-mu.vercel.app/zh/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pixel-playground-mu.vercel.app/" />
   </url>
   <url>
     <loc>https://pixel-playground-mu.vercel.app/en/</loc>
@@ -14,6 +15,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://pixel-playground-mu.vercel.app/en/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://pixel-playground-mu.vercel.app/ja/" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pixel-playground-mu.vercel.app/zh/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pixel-playground-mu.vercel.app/" />
   </url>
   <url>
     <loc>https://pixel-playground-mu.vercel.app/ja/</loc>
@@ -21,6 +23,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://pixel-playground-mu.vercel.app/en/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://pixel-playground-mu.vercel.app/ja/" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pixel-playground-mu.vercel.app/zh/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pixel-playground-mu.vercel.app/" />
   </url>
   <url>
     <loc>https://pixel-playground-mu.vercel.app/zh/</loc>
@@ -28,5 +31,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://pixel-playground-mu.vercel.app/en/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://pixel-playground-mu.vercel.app/ja/" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pixel-playground-mu.vercel.app/zh/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pixel-playground-mu.vercel.app/" />
   </url>
 </urlset>
